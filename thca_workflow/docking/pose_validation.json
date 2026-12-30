@@ -1,0 +1,672 @@
+[
+  {
+    "pose_index": 0,
+    "ligand_name": "CBGA_pose1",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1226,
+      "max_bond_angle_dev_deg": 5.39,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 0.775,
+      "internal_strain_kcal": 39.989,
+      "min_protein_ligand_dist_A": 2.799,
+      "min_protein_ligand_vdw_ratio": 0.921,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 1,
+    "ligand_name": "CBGA_pose2",
+    "all_passed": true,
+    "pb_valid": true,
+    "n_passed": 10,
+    "n_total": 10,
+    "failed_checks": [],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": true,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1225,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.023,
+      "internal_strain_kcal": 10.049,
+      "min_protein_ligand_dist_A": 3.176,
+      "min_protein_ligand_vdw_ratio": 0.934,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 2,
+    "ligand_name": "CBGA_pose3",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1225,
+      "max_bond_angle_dev_deg": 5.39,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 0.864,
+      "internal_strain_kcal": 50.218,
+      "min_protein_ligand_dist_A": 2.937,
+      "min_protein_ligand_vdw_ratio": 0.923,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 3,
+    "ligand_name": "CBGA_pose4",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1226,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.026,
+      "internal_strain_kcal": 20.166,
+      "min_protein_ligand_dist_A": 3.291,
+      "min_protein_ligand_vdw_ratio": 0.966,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 4,
+    "ligand_name": "CBGA_pose5",
+    "all_passed": true,
+    "pb_valid": true,
+    "n_passed": 10,
+    "n_total": 10,
+    "failed_checks": [],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": true,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1226,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.025,
+      "internal_strain_kcal": 8.081,
+      "min_protein_ligand_dist_A": 2.956,
+      "min_protein_ligand_vdw_ratio": 0.939,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 5,
+    "ligand_name": "CBGA_pose6",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1226,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.021,
+      "internal_strain_kcal": 24.273,
+      "min_protein_ligand_dist_A": 3.175,
+      "min_protein_ligand_vdw_ratio": 0.986,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 6,
+    "ligand_name": "CBGA_pose7",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1225,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.048,
+      "internal_strain_kcal": 80.56,
+      "min_protein_ligand_dist_A": 2.936,
+      "min_protein_ligand_vdw_ratio": 0.899,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 7,
+    "ligand_name": "CBGA_pose8",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1226,
+      "max_bond_angle_dev_deg": 5.39,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.051,
+      "internal_strain_kcal": 77.541,
+      "min_protein_ligand_dist_A": 3.042,
+      "min_protein_ligand_vdw_ratio": 0.928,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 8,
+    "ligand_name": "CBGA_pose9",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1226,
+      "max_bond_angle_dev_deg": 5.39,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 0.984,
+      "internal_strain_kcal": 50.51,
+      "min_protein_ligand_dist_A": 3.256,
+      "min_protein_ligand_vdw_ratio": 0.993,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 9,
+    "ligand_name": "CBGA_pose10",
+    "all_passed": true,
+    "pb_valid": true,
+    "n_passed": 10,
+    "n_total": 10,
+    "failed_checks": [],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": true,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1225,
+      "max_bond_angle_dev_deg": 5.39,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 0.912,
+      "internal_strain_kcal": 13.596,
+      "min_protein_ligand_dist_A": 2.985,
+      "min_protein_ligand_vdw_ratio": 0.961,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 10,
+    "ligand_name": "CBGA_pose11",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1226,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 0.893,
+      "internal_strain_kcal": 17.989,
+      "min_protein_ligand_dist_A": 2.67,
+      "min_protein_ligand_vdw_ratio": 0.878,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 11,
+    "ligand_name": "CBGA_pose12",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1226,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0059,
+      "min_internal_vdw_ratio": 1.036,
+      "internal_strain_kcal": 17.914,
+      "min_protein_ligand_dist_A": 3.066,
+      "min_protein_ligand_vdw_ratio": 0.952,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 12,
+    "ligand_name": "CBGA_pose13",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1225,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0059,
+      "min_internal_vdw_ratio": 0.989,
+      "internal_strain_kcal": 28.39,
+      "min_protein_ligand_dist_A": 3.094,
+      "min_protein_ligand_vdw_ratio": 0.967,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 13,
+    "ligand_name": "CBGA_pose14",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1225,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.058,
+      "internal_strain_kcal": 15.056,
+      "min_protein_ligand_dist_A": 3.101,
+      "min_protein_ligand_vdw_ratio": 0.99,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 14,
+    "ligand_name": "CBGA_pose15",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1225,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0059,
+      "min_internal_vdw_ratio": 0.992,
+      "internal_strain_kcal": 20.657,
+      "min_protein_ligand_dist_A": 2.968,
+      "min_protein_ligand_vdw_ratio": 0.873,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 15,
+    "ligand_name": "CBGA_pose16",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1225,
+      "max_bond_angle_dev_deg": 5.39,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0059,
+      "min_internal_vdw_ratio": 0.948,
+      "internal_strain_kcal": 60.941,
+      "min_protein_ligand_dist_A": 2.594,
+      "min_protein_ligand_vdw_ratio": 0.806,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 16,
+    "ligand_name": "CBGA_pose17",
+    "all_passed": true,
+    "pb_valid": true,
+    "n_passed": 10,
+    "n_total": 10,
+    "failed_checks": [],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": true,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1225,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.032,
+      "internal_strain_kcal": 13.619,
+      "min_protein_ligand_dist_A": 2.881,
+      "min_protein_ligand_vdw_ratio": 0.895,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 17,
+    "ligand_name": "CBGA_pose18",
+    "all_passed": true,
+    "pb_valid": true,
+    "n_passed": 10,
+    "n_total": 10,
+    "failed_checks": [],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": true,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1226,
+      "max_bond_angle_dev_deg": 5.4,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.015,
+      "internal_strain_kcal": 12.202,
+      "min_protein_ligand_dist_A": 2.969,
+      "min_protein_ligand_vdw_ratio": 0.949,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 18,
+    "ligand_name": "CBGA_pose19",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1226,
+      "max_bond_angle_dev_deg": 5.39,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.035,
+      "internal_strain_kcal": 29.947,
+      "min_protein_ligand_dist_A": 2.992,
+      "min_protein_ligand_vdw_ratio": 0.984,
+      "n_protein_ligand_clashes": 0
+    }
+  },
+  {
+    "pose_index": 19,
+    "ligand_name": "CBGA_pose20",
+    "all_passed": false,
+    "pb_valid": false,
+    "n_passed": 9,
+    "n_total": 10,
+    "failed_checks": [
+      "internal_energy_strain"
+    ],
+    "checks": {
+      "mol_loaded_and_sanitized": true,
+      "all_atoms_connected": true,
+      "bond_lengths": true,
+      "bond_angles": true,
+      "aromatic_ring_flatness": true,
+      "double_bond_flatness": true,
+      "tetrahedral_chirality": true,
+      "internal_steric_clash": true,
+      "internal_energy_strain": false,
+      "protein_ligand_clash": true
+    },
+    "metrics": {
+      "max_bond_length_dev_A": 0.1225,
+      "max_bond_angle_dev_deg": 5.39,
+      "max_aromatic_dev_A": 0.0136,
+      "max_double_bond_dev_A": 0.0058,
+      "min_internal_vdw_ratio": 1.036,
+      "internal_strain_kcal": 56.043,
+      "min_protein_ligand_dist_A": 3.213,
+      "min_protein_ligand_vdw_ratio": 0.998,
+      "n_protein_ligand_clashes": 0
+    }
+  }
+]

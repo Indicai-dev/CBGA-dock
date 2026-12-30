@@ -1,0 +1,19 @@
+# Apply this preset after opening the docked complex or another model with :CBG and :FAD.
+set bgColor #050807
+hide cartoons
+hide atoms
+select zone :CBG 7 residues false
+show sel atoms
+style sel stick
+color sel #414947
+select zone :CBG 3.7 residues false
+color sel #176b4f
+color :FAD #f2d04e
+show :CBG atoms
+style :CBG stick
+color :CBG #20c9b5
+color :CBG@O* #ff3030
+select zone :CBG 7 residues false
+view sel pad 0.06
+~select
+lighting soft

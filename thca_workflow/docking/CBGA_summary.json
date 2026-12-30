@@ -1,0 +1,48 @@
+{
+  "ligand_name": "CBGA",
+  "receptor_file": "/Users/bil/Desktop/SRC/CBGA-dock/thca_workflow/pandadock_prepared/intermediate/receptor_processed.pdb",
+  "grid_center": [
+    64.946,
+    58.746,
+    -28.51
+  ],
+  "grid_dimensions": [
+    26.0,
+    26.0,
+    26.0
+  ],
+  "algorithm_used": "pandadock",
+  "scoring_function": "vina",
+  "ensemble_binding_energy": -3.649215356887918,
+  "ensemble_confidence": 0.9647964279787963,
+  "num_poses": 20,
+  "runtime_seconds": 453.1722710132599,
+  "parameters": {
+    "exhaustiveness": 16,
+    "n_steps": 400,
+    "n_torsions": 10,
+    "n_dof": 16,
+    "grid_spacing": 0.375,
+    "rigid_ligand": false,
+    "rmsd_cutoff": 2.0,
+    "seed": 44,
+    "n_workers": 4,
+    "sample_rings": false,
+    "ring_conformers": 1,
+    "energy_evaluations": 603710,
+    "restraints": [
+      {
+        "label": "CBGA aromatic ring centroid near FAD isoalloxazine",
+        "mode": "centroid",
+        "min_dist": 0.0,
+        "max_dist": 6.5,
+        "distance_A": 6.553,
+        "violation_A": 0.053,
+        "penalty_kcal": 0.008,
+        "satisfied": true
+      }
+    ],
+    "calibrated_weights": false
+  },
+  "best_pose_energy": -9.921591877951162
+}

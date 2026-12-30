@@ -1,0 +1,96 @@
+{
+  "target": "Cannabis sativa tetrahydrocannabinolic acid synthase",
+  "pdb_id": "3VTE",
+  "pdb_resolution_angstrom": 2.75,
+  "native_cofactor": "FAD retained as a rigid receptor component during docking",
+  "prepared_fad_internal_bonds": 91,
+  "native_fad_bicovalent_links": [
+    "His114 ND1\u2013FAD C8M",
+    "Cys176 SG\u2013FAD C6"
+  ],
+  "ligand": {
+    "name": "CBGA",
+    "pubchem_cid": 6449999,
+    "isomeric_state": "(2E)",
+    "formal_charge_at_pH_7_4": -1
+  },
+  "binding_site": {
+    "method": "cavity_detection",
+    "confidence": 0.2303254250823447,
+    "cavity_center_angstrom": [
+      64.9456134634048,
+      58.74633366600023,
+      -28.509734258900608
+    ],
+    "fad_isoalloxazine_center_angstrom": [
+      65.09773333333334,
+      54.85133333333332,
+      -27.2762
+    ],
+    "distance_to_fad_center_angstrom": 4.08849297592449,
+    "grid_dimensions_angstrom": [
+      26.0,
+      26.0,
+      26.0
+    ],
+    "rationale": "PandaDock cavity center constrained to the FAD-adjacent active site"
+  },
+  "active_site_pose_constraint": {
+    "type": "PandaDock flat-bottom restraint on CBGA aromatic-ring centroid",
+    "target": "FAD isoalloxazine-ring centroid",
+    "maximum_distance_angstrom": 6.5,
+    "force_constant_kcal_mol_angstrom2": 3.0,
+    "docking_box_dimensions_angstrom": [
+      26.0,
+      26.0,
+      26.0
+    ],
+    "selected_aromatic_centroid_distance_angstrom": 6.484742693794578
+  },
+  "docking": {
+    "selected_pose_index": 16,
+    "pose_name": "CBGA_pose17",
+    "pandaDock_vina_score_kcal_mol": -8.989,
+    "docking_ensemble_score_kcal_mol": -3.649215356887918,
+    "docking_ensemble_confidence": 0.9647964279787963,
+    "aromatic_ring_centroid_to_fad_isoalloxazine_angstrom": 6.484742693794578,
+    "active_site_restraint_max_distance_angstrom": 6.5,
+    "pose_validation": {
+      "pose_index": 16,
+      "ligand_name": "CBGA_pose17",
+      "all_passed": true,
+      "pb_valid": true,
+      "n_passed": 10,
+      "n_total": 10,
+      "failed_checks": [],
+      "checks": {
+        "mol_loaded_and_sanitized": true,
+        "all_atoms_connected": true,
+        "bond_lengths": true,
+        "bond_angles": true,
+        "aromatic_ring_flatness": true,
+        "double_bond_flatness": true,
+        "tetrahedral_chirality": true,
+        "internal_steric_clash": true,
+        "internal_energy_strain": true,
+        "protein_ligand_clash": true
+      },
+      "metrics": {
+        "max_bond_length_dev_A": 0.1225,
+        "max_bond_angle_dev_deg": 5.4,
+        "max_aromatic_dev_A": 0.0136,
+        "max_double_bond_dev_A": 0.0058,
+        "min_internal_vdw_ratio": 1.032,
+        "internal_strain_kcal": 13.619,
+        "min_protein_ligand_dist_A": 2.881,
+        "min_protein_ligand_vdw_ratio": 0.895,
+        "n_protein_ligand_clashes": 0
+      }
+    },
+    "number_of_validated_poses": 20,
+    "number_of_passing_poses": 5,
+    "number_satisfying_active_site_restraint": 2,
+    "selection_rule": "lowest PandaDock score among PoseBusters-passing poses whose CBGA aromatic-ring centroid satisfies the FAD-near distance restraint"
+  },
+  "interpretation": "Computational docking pose hypothesis, not a measured binding mode or affinity. The crystal structure has no CBGA co-crystal ligand."
+}

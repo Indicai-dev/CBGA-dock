@@ -1,0 +1,16 @@
+{
+  "restraints": [
+    {
+      "target_xyz": [
+        65.09773333333334,
+        54.85133333333332,
+        -27.2762
+      ],
+      "selector": "smarts:c1ccccc1",
+      "mode": "centroid",
+      "max_dist": 6.5,
+      "force_constant": 3.0,
+      "label": "CBGA aromatic ring centroid near FAD isoalloxazine"
+    }
+  ]
+}

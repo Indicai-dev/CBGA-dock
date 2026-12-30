@@ -1,0 +1,46 @@
+============================================================
+PandaDock Preprocessing Report
+============================================================
+Generated: 2026-12-29 11:06:32
+
+RECEPTOR PROCESSING
+------------------------------
+Input file: /Users/bil/Desktop/SRC/CBGA-dock/thca_workflow/inputs/THCAS_FAD_receptor.pdb
+Output file: /Users/bil/Desktop/SRC/CBGA-dock/thca_workflow/pandadock_prepared/intermediate/receptor_processed.pdb
+Format: .pdb
+pH used: 7.4
+Original atoms: 4076
+Final atoms: 8097
+Atoms added: 4021
+
+No missing residues found.
+
+No missing atoms found.
+
+Hydrogens added: 4021
+Charges assigned: True
+
+
+LIGAND PROCESSING
+------------------------------
+Input file: /Users/bil/Desktop/SRC/CBGA-dock/thca_workflow/inputs/CBGA.sdf
+Output file: /Users/bil/Desktop/SRC/CBGA-dock/thca_workflow/pandadock_prepared/intermediate/ligand_processed.sdf
+Format: .sdf
+Original atoms: 26
+Final atoms: 57
+Hydrogens added: 31
+Minimized: True
+Energy before minimization: 198.47 kcal/mol
+Energy after minimization: 45.79 kcal/mol
+Energy change: -152.68 kcal/mol
+
+
+SUMMARY
+------------------------------
+Receptor atoms: 4076 -> 8097
+Ligand atoms: 26 -> 57
+Total atoms processed: 8154
+
+Preprocessing completed successfully.
+Files are ready for docking workflow.
+============================================================

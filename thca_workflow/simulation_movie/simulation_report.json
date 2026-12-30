@@ -1,0 +1,19 @@
+{
+  "engine": "OpenMM",
+  "solvation": "implicit OBC1",
+  "simulation_steps": 5000,
+  "timestep_fs": 2.0,
+  "duration_ps": 10.0,
+  "trajectory_frames": 50,
+  "system_particles": 8154,
+  "initial_potential_energy": "287401.42755126953 kJ/mol",
+  "minimized_potential_energy": "-66570.39706420898 kJ/mol",
+  "final_potential_energy": "-42255.49346923828 kJ/mol",
+  "fad_restraint": "native FAD coordinates restrained; dual covalent links represented by distance springs",
+  "fad_force_field_model": "GAFF template from the neutral RCSB ideal FAD component; cofactor protonation and covalent-adduct bonded terms are approximate",
+  "covalent_link_springs": [
+    "Cys176 SG-FAD C6 (1.87 A; prepared residue 145)",
+    "His114 ND1-FAD C8M (1.53 A; prepared residue 83)"
+  ],
+  "limitations": "Short implicit-solvent trajectory for visualization and pose relaxation, not production MD. FAD link distance springs and positional restraints do not reproduce the full bonded force-field terms of the bicovalent flavin adduct."
+}
